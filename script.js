@@ -27,14 +27,17 @@ function agecalc() {
             ${birthday.toDateString()}
           </span>
           <span>
-            ${Years} Years
+            ${Years}
           </span>
+          Years
           <span>
-            ${Months} Months
+            ${Months}
           </span>
+          Months
           <span>
-            ${Days} Days
+            ${Days}
           </span>
+          Days
       </div>
     `;
     display.innerHTML = html;
